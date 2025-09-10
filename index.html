@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marco Photo - Consumerism Through Photography</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>Marco Photo</h1>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#concept" class="nav-link">Concept</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <div class="theme-toggle">
+                <button id="themeBtn" class="theme-btn">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Floating Decorative Elements -->
+    <div class="floating-elements">
+        <div class="floating-circle circle-1"></div>
+        <div class="floating-circle circle-2"></div>
+        <div class="floating-circle circle-3"></div>
+        <div class="floating-square square-1"></div>
+        <div class="floating-square square-2"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Homepage Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <h2 class="hero-title">Consumerism Through Photography</h2>
+                <p class="hero-subtitle">Exploring the contrast between aspiration and reality in modern consumption</p>
+            </div>
+
+            <!-- Sub-themes Grid -->
+            <div class="themes-grid">
+                <div class="theme-card" data-theme="food">
+                    <div class="theme-image">
+                        <img src="images/cover_food.svg" alt="Food Cover" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="theme-content">
+                        <h3>Food & Coffee</h3>
+                        <p>From Instagram-worthy plates to everyday meals, artisanal lattes to instant convenience</p>
+                        <button class="explore-btn" onclick="showTheme('food')">Explore</button>
+                    </div>
+                </div>
+
+                <div class="theme-card" data-theme="travel">
+                    <div class="theme-image">
+                        <img src="images/cover_travel.svg" alt="Travel Cover" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="theme-content">
+                        <h3>Travel</h3>
+                        <p>Pristine destinations vs authentic experiences</p>
+                        <button class="explore-btn" onclick="showTheme('travel')">Explore</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Concept Section -->
+        <section id="concept" class="section">
+            <div class="concept-container">
+                <h2 class="section-title">The Concept</h2>
+                <div class="concept-content">
+                    <div class="concept-text">
+                        <p>In our hyper-connected world, social media has created a new form of consumerism where experiences are curated, filtered, and commodified. This project explores the stark contrast between the aspirational images we consume and the reality behind them.</p>
+                        
+                        <p>Through dual-perspective photography, we examine how consumer culture shapes our perception of food, coffee, and travel. Each comparison reveals the tension between authenticity and performance, between what we truly need and what we're told we want.</p>
+                        
+                        <h3>Digitization</h3>
+                        <p>From film to digital and now to smartphones, digitization has transformed how photography is created and shared. Photos are no longer just memory keepers but also tools for identity display and communication. While digital technology makes capturing and editing easier, it does not erase photography’s intrinsic value. Documentary, war, and news photography still emphasize long-term preservation and historical evidence—different from the instant, entertainment-driven nature of streaming media. Digitization expands photography’s possibilities, but it does not turn it entirely into streaming.</p>
+
+                        <h3>Convergence</h3>
+                        <p>Streaming media did not “kill” photography; it reshaped it into new hybrid forms. On platforms, photos often appear with filters and interactive cues, contrasting with traditional static images. This “liquid photography” illustrates how photos flow across social platforms, yet traditional photography still lives in exhibitions, newsrooms, and art spaces. As Jenkins argued, old media never simply die—they coexist with new forms. Convergence creates a multimodal media ecosystem, but it does not mean uniformity: traditional and platform-native photography develop side by side.</p>
+
+                        <h3>Discoverability</h3>
+                        <p>In the social media era, whether an image is seen no longer depends on curators or exhibitions, but on algorithms, hashtags, and user engagement. Likes, shares, and comments now shape visibility. Yet photography also retains “slower” forms of discoverability—through exhibitions, print publications, and contests—that preserve cultural and artistic value. This shows that while platforms redefine visibility, photography is not fully dependent on them. It continues to operate in broader cultural spaces beyond algorithmic logic.</p>
+
+                        <h3>Visual Philosophy</h3>
+                        <p>The bright, saturated aesthetic represents the polished world of social media consumption, while the dark, minimalist style reveals the raw, unfiltered truth behind our consumer choices.</p>
+                    </div>
+                    <div class="concept-visual">
+                        <div class="visual-comparison">
+                            <div class="visual-side bright">
+                                <h4>Bright Side</h4>
+                                <p>Instagram-ready, aspirational, filtered reality</p>
+                            </div>
+                            <div class="visual-side dark">
+                                <h4>Dark Side</h4>
+                                <p>Raw, authentic, unfiltered truth</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="about-container">
+                <h2 class="section-title">About Marco</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="images/toxiang.jpg" alt="Marco Portrait" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="about-text">
+                        <p>My name is Linzhenyu, English name Marco, 21 years old now. I am a shutterbug from Fujian, China, currently studying Communication at Curtin University in Singapore for two years.</p>
+                        
+                        <p>Singapore is a very beautiful place - it's not just the beautiful night view of the city, the natural scenery is also attractive to me living here. Singapore's unique culture also brings a different photography experience. Here, many different cultures come together: Indian culture, Malay culture, Vietnamese culture and Chinese culture. These are some of the reasons that support my photography.</p>
+                        
+                        <p>On the other hand, what attracts me is the photography itself. Photography is a hobby that is full of unique interest. Whenever you walk by a place, take a picture with your camera, after a while, it will show up in your memory, the feeling persisted even many years later.</p>
+                        
+                        <div class="contact-info">
+                            <h3>Contact</h3>
+                            <p>Email: marcolin004711@outlook.com</p>
+                            <p>Instagram: @MARCONNNNN7</p>
+                            <p>X (Twitter): @LinMa25960</p>
+                            <p>Location: Singapore</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright-notice">
+                    <h3>Copyright & Media Use Notice</h3>
+                    <p>All images on this site come from three sources: Creative Commons-licensed photos, original images taken by the author, and carefully selected online materials with license details. This website is created for educational, research, and non-profit purposes only. Content is shared under the Creative Commons BY-NC-SA 4.0 License, which allows reuse and remixing for non-commercial purposes with proper attribution. Sources and references are listed to distinguish original works from quoted materials.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Theme Detail Sections -->
+        <section id="food-detail" class="theme-detail">
+            <div class="detail-container">
+                <button class="back-btn" onclick="showHome()">← Back to Home</button>
+                <h2>Food & Coffee: The Instagram vs Reality</h2>
+                <div class="comparison-grid">
+                    <div class="comparison-pair">
+                        <h3>Food Comparison 2</h3>
+                        <div class="image-pair">
+                            <div class="image-container bright">
+                                <img src="images/food_aspirational_2.jpg" alt="Food Aspirational 2" style="width:100%;height:100%;object-fit:cover;">
+                                <p class="image-caption">Aspirational</p>
+                            </div>
+                            <div class="image-container dark">
+                                <img src="images/food_reality_2.jpg" alt="Food Reality 2" style="width:100%;height:100%;object-fit:cover;">
+                                <p class="image-caption">Reality</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comparison-pair">
+                        <h3>Coffee Comparison 2</h3>
+                        <div class="image-pair">
+                            <div class="image-container bright">
+                                <img src="images/coffee_aspirational_2.jpg" alt="Coffee Aspirational 2" style="width:100%;height:100%;object-fit:cover;">
+                                <p class="image-caption">Aspirational</p>
+                            </div>
+                            <div class="image-container dark">
+                                <img src="images/coffee_reality_2.jpg" alt="Coffee Reality 2" style="width:100%;height:100%;object-fit:cover;">
+                                <p class="image-caption">Reality</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="travel-detail" class="theme-detail">
+            <div class="detail-container">
+                <button class="back-btn" onclick="showHome()">← Back to Home</button>
+                <h2>Travel: Dreams vs Reality</h2>
+                <div class="travel-gallery">
+                    <!-- Comparison 1: Dream 3 (cropped) vs Reality 1 -->
+                    <div class="travel-comparison comparison-1">
+                        <div class="image-container bright dream-cropped">
+                            <img src="images/travel_dream_3.jpg" alt="Travel Dream 3" onerror="this.onerror=null;this.src='images/placeholder_travel.svg';">
+                            <p class="image-caption">Aspirational</p>
+                            <p class="image-credit">Original Photo — Marco Lin</p>
+                        </div>
+                        <div class="image-container dark">
+                            <img src="images/travel_reality_1.jpg" alt="Travel Reality 1" onerror="this.onerror=null;this.src='images/placeholder_travel.svg';">
+                            <p class="image-caption">Reality</p>
+                            <p class="image-credit">Original Photo — Marco Lin</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Comparison 2: Dream 4 (full vertical) vs Reality 2 -->
+                    <div class="travel-comparison comparison-2">
+                        <div class="image-container bright dream-vertical">
+                            <img src="images/travel_dream_4.jpg" alt="Travel Dream 4" onerror="this.onerror=null;this.src='images/placeholder_travel.svg';">
+                            <p class="image-caption">Aspirational</p>
+                            <p class="image-credit">Original Photo — Marco Lin</p>
+                        </div>
+                        <div class="image-container dark">
+                            <img src="images/travel_reality_2.jpg" alt="Travel Reality 2" onerror="this.onerror=null;this.src='images/placeholder_travel.svg';">
+                            <p class="image-caption">Reality</p>
+                            <p class="image-credit">Original Photo — Marco Lin</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <h3>Marco Photo</h3>
+                    <p>Exploring consumerism through photography</p>
+                    <div class="footer-social">
+                        <a href="https://twitter.com/LinMa25960" target="_blank" class="social-link">
+                            <span class="social-icon">𝕏</span>
+                        </a>
+                        <a href="https://instagram.com/MARCONNNNN7" target="_blank" class="social-link">
+                            <span class="social-icon">📷</span>
+                        </a>
+                        <a href="mailto:marcolin004711@outlook.com" class="social-link">
+                            <span class="social-icon">✉</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <a href="#home" class="footer-link">Home</a>
+                    <a href="#concept" class="footer-link">Concept</a>
+                    <a href="#about" class="footer-link">About</a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Marco Lin. All rights reserved.</p>
+                <p class="footer-location">Singapore</p>
+            </div>
+        </div>
+        <div class="footer-decoration">
+            <div class="footer-wave"></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
